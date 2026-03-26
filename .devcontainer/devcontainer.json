@@ -1,0 +1,5 @@
+{
+  "name": "Linux Desktop",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "sudo apt update && sudo apt install xfce4 xfce4-goodies tightvncserver novnc websockify -y"
+}
